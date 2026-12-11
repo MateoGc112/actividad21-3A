@@ -17,4 +17,5 @@ No necesitas un gran telescopio: basta con curiosidad y una noche despejada.
 - Técnicas para observar la Luna
 - Cómo reconocer las constelaciones principales
 
-[Empezar ahora](docs/equipo){: .btn .btn-primary }
+[Empezar ahora]({{ '/docs/equipo/' | relative_url }}){: .btn .btn-primary .mr-2 }
+[Acerca de este sitio]({{ '/acerca-de/' | relative_url }}){: .btn }

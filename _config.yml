@@ -23,9 +23,11 @@ email: mgutierrezc16@educantabria.es
 description: >- # this means to ignore newlines until "baseurl:"
   Manual de iniciación a la astronomía amateur
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://actividad21-3a.netlify.app" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://staging.XXXX.amplifyapp.com" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: Mati112
 github_username:  MateoGc112
+
+permalink: pretty
 
 # Build settings
 theme: just-the-docs
@@ -59,3 +61,7 @@ footer_content: "Actividad 21 – Ejercicio 3A · Desplegado en Netlify"
 #   - vendor/ruby/
 #   - vendor
 #   - netlify.toml
+#   - deploy.sh
+#   - deploy.ps1
+#   - site.zip
+#   - README.md
